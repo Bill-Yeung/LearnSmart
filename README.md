@@ -1,6 +1,6 @@
 # LearnSmart
 
-LearnSmart is an AI-powered learning platform developed as a Software Engineering Final Year Project (Group 10). It combines a web application, an AR/VR Memory Palace experience, and an AI-backed backend to support personalised study, content generation, and gamified learning.
+LearnSmart is an AI-powered learning platform built by a software engineering team. It combines a web application, an AR/VR Memory Palace experience, and an AI-backed backend to support personalised study, content generation, and gamified learning.
 
 ## Features
 
@@ -15,7 +15,7 @@ LearnSmart is an AI-powered learning platform developed as a Software Engineerin
 ## Repository Layout
 
 ```
-FYP-LearnSmart/
+LearnSmart/
 ├── apps/
 │   ├── web/        # React + Vite + TypeScript frontend
 │   └── ARVR/       # Apple Vision Pro / iOS Memory Palace (Xcode project)
@@ -104,8 +104,8 @@ cd backend && pytest
 
 `docker-compose.prod.yml` provides the production stack. Reverse-proxy and TLS termination are handled via the configs under `deploy/nginx`, and WireGuard tunnels the Mac mini model gateway.
 
-## Project
+## Sample data
 
-Software Engineering Final Year Project — Group 10.
+The database seed includes AI-generated demonstration data for study materials, practice answers and learning progress.
 
 See `docs/` and `BUGS_REPORT.md` for additional documentation.

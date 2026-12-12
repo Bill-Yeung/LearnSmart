@@ -52,7 +52,7 @@ export function BasicInfoSection({
         <div>
           <TextField
             label="Template name"
-            placeholder="e.g. ITP4507 Factory Patterns · Mystery Mode"
+            placeholder="e.g. Factory Patterns · Mystery Mode"
             value={templateName}
             onChange={(e) => setTemplateName(e.target.value)}
             error={templateNameError}
@@ -178,7 +178,7 @@ export function ContentInfoSection(props: ContentInfoSectionProps) {
           <input
             type="text"
             className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 shadow-sm outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 dark:border-gray-600 dark:bg-gray-800 dark:text-white"
-            placeholder="e.g. ITP4507 or custom subject code"
+            placeholder="e.g. a custom subject code"
             value={subjectCode}
             onChange={(e) => {
               setSubjectCode(e.target.value)

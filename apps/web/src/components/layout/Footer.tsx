@@ -62,7 +62,7 @@ export function Footer({ onNavigate }: Props) {
           <div className="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
             <span>Made with</span>
             <HeartIcon />
-            <span>by IVE SE Group 10</span>
+            <span>by the LearnSmart team</span>
           </div>
         </div>
       </div>
